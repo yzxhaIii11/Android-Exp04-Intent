@@ -80,10 +80,17 @@
 3. **屏幕适配**：工具箱主体采用 `ScrollView` 包裹，确保在较小分辨率或横屏环境下所有按钮均可完整滚动点击。
 
 <div align="center">
-  <img src="./screenshots/toolbox_main.png" width="200" alt="Intent工具箱" />
-  <img src="./screenshots/toolbox_dialer.png" width="200" alt="打开拨号界面" />
-  <img src="./screenshots/toolbox_sms.png" width="200" alt="编辑短信" />
-  <img src="./screenshots/toolbox_share.png" width="200" alt="系统分享选择器" />
+  <img src="./screenshots/toolbox_main.png" width="190" alt="Intent工具箱" />
+  <img src="./screenshots/toolbox_web.png" width="190" alt="打开网页" />
+  <img src="./screenshots/toolbox_dialer.png" width="190" alt="打开拨号界面" />
+  <img src="./screenshots/toolbox_sms.png" width="190" alt="编辑短信" />
+</div>
+<br/>
+<div align="center">
+  <img src="./screenshots/toolbox_map.png" width="190" alt="打开地图" />
+  <img src="./screenshots/toolbox_email.png" width="190" alt="编辑邮件" />
+  <img src="./screenshots/toolbox_share.png" width="190" alt="分享文本" />
+  <img src="./screenshots/toolbox_settings.png" width="190" alt="打开系统设置" />
 </div>
 
 ---
@@ -135,5 +142,5 @@ Android-Exp04-Intent/
 | :--- | :--- | :---: |
 | 主导航 | 显式 Intent 正常跳转至实验一与实验二页面 | ✅ |
 | 实验一（Photo Picker） | 拉起系统照片选择器 / 选中图片回显预览 / 按钮更新为“重新选择” / 旋转状态保持 | ✅ |
-| 实验二（Intent 工具箱） | 拨号预填 `10086` / 短信预填收件人与正文 / 系统分享选择器弹出 / 目标缺失容错提示 | ✅ |
+| 实验二（Intent 工具箱） | 网页 / 拨号 / 短信 / 地图 / 邮件 / 系统分享 / 系统设置 7 项隐式 Intent 全流程跳转与容错 | ✅ |
 | 编译构建 | `.\gradlew.bat assembleDebug` 零错误通过 | ✅ |
